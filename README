@@ -1,0 +1,61 @@
+karambola - 3D Minkowski Tensor Analysis Package
+=================================================
+
+karambola computes Minkowski functionals and Minkowski tensors for
+triangulated surface meshes in 3D.  These are robust shape measures
+used in morphometry, materials science, and statistical physics.
+
+Full documentation is available at:
+  https://morphometry.org/software/karambola
+
+Dependencies
+------------
+- C++17 compiler (g++ >= 7, clang >= 7, MSVC >= 1914)
+- GSL (GNU Scientific Library) >= 2.0
+
+Building
+--------
+
+Using CMake (recommended):
+
+  mkdir build && cmake -S . -B build
+  cmake --build build -j
+  ctest --test-dir build        # run tests
+
+Using GNU Make:
+
+  make -j
+  make test
+
+Usage
+-----
+
+  ./karambola -i input.poly --nolabels
+  ./karambola -i input.poly --labels
+  ./karambola --help
+
+Input files are .poly or .off triangle meshes.  The --labels flag
+indicates per-facet labels that partition the surface into regions
+for component-wise analysis.
+
+Output is written to a directory named <input>_mink_val/ containing
+the Minkowski tensors, eigenvalues, and surface properties.
+
+Minkowski functionals computed:
+  w000 (volume), w100 (area), w200 (integrated mean curvature),
+  w300 (integrated Gaussian curvature)
+  w010, w020, w102, w103, w104 (vector / tensor extensions)
+  w110, w120, w220, w320
+  w210, w310, w202
+  msm (spherical Minkowski)
+
+References
+----------
+If you use this software, please cite:
+  Schröder-Turk et al., "karambola - 3D Minkowski Tensor Package"
+  https://doi.org/10.1016/j.jmps.2010.09.009
+  (see CITATION.cff)
+
+License
+-------
+GPLv3 (see LICENSE)
