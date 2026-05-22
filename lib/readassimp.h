@@ -1,8 +1,8 @@
 #ifndef READ_ASSIMP_H_INCLUDED
 #define READ_ASSIMP_H_INCLUDED
 
-#include "readpoly.h"
 #include <string>
+#include "readpoly.h"
 
 /**
  * Load a 3D mesh file using the Assimp library.
@@ -11,4 +11,4 @@
  */
 void parse_assimp_file(PolyFileSink* sink, const std::string& filename);
 
-#endif // READ_ASSIMP_H_INCLUDED
+#endif  // READ_ASSIMP_H_INCLUDED

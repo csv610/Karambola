@@ -12,13 +12,13 @@ void run_benchmark(const std::string& filename)
 
     Triangulation surface;
     CalcOptions CO;
-    
+
     CO.labels_set = false;
     ReadIntoTriangulation adap1(&surface, false);
     TriangulatingPolyFileSink adap2(&adap1);
 
     auto start_load = std::chrono::high_resolution_clock::now();
-    
+
     if (filename.rfind(".poly") != std::string::npos)
     {
         std::ifstream is(filename.c_str());
@@ -41,7 +41,8 @@ void run_benchmark(const std::string& filename)
     std::chrono::duration<double> elapsed_load = end_load - start_load;
     std::cout << "  Load & Prep: " << std::fixed << std::setprecision(4) << elapsed_load.count() << "s" << std::endl;
 
-    auto bench_functional = [&](const std::string& name) {
+    auto bench_functional = [&](const std::string& name)
+    {
         auto start = std::chrono::high_resolution_clock::now();
         if (name == "w000")
             calculate_wxxx<CompWiseScalarMinkValResultType>("w000", CO, surface);

@@ -9,17 +9,16 @@
 //!  copyright     : Universitaet Erlangen
 //!  -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 
-
-#include "lib/Kmath.h"
-#include <string>
 #include <iostream>
+#include <string>
+#include "lib/Kmath.h"
 
-#include "lib/Vector.h"
-#include "lib/tensor.h"
+#include "lib/CalcOptions.h"
 #include "lib/MinkValResultType.h"
+#include "lib/Vector.h"
 #include "lib/check_command_line.h"
 #include "lib/check_surface.h"
-#include "lib/CalcOptions.h"
+#include "lib/tensor.h"
 
 #include "minkowski_functions/calculate.h"
 #include "minkowski_functions/calculate_wxxx.h"
@@ -29,4 +28,4 @@
 #include "print_functions/print_functions.h"
 #include "print_functions/write_functions.h"
 
-#endif // KARAMBOLA_H_INCLUDED
+#endif  // KARAMBOLA_H_INCLUDED

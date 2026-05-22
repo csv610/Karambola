@@ -140,8 +140,7 @@ inline void vector_normalize(Vector* x)
 // cross product
 constexpr Vector cross_product(const Vector& lhs, const Vector& rhs)
 {
-    return Vector(lhs[1] * rhs[2] - lhs[2] * rhs[1],
-                  lhs[2] * rhs[0] - lhs[0] * rhs[2],
+    return Vector(lhs[1] * rhs[2] - lhs[2] * rhs[1], lhs[2] * rhs[0] - lhs[0] * rhs[2],
                   lhs[0] * rhs[1] - lhs[1] * rhs[0]);
 }
 

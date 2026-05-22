@@ -64,8 +64,8 @@ T calculate_w(const std::string& name, const Triangulation& surface, const CompW
 
 template <>
 CompWiseScalarMinkValResultType calculate_w(const std::string& name, const Triangulation& surface,
-                                            const CompWiseScalarMinkValResultType& w_scalar,
-                                            const CompWiseVectorMinkValResultType& w_vector)
+                                            const CompWiseScalarMinkValResultType& /* w_scalar */,
+                                            const CompWiseVectorMinkValResultType& /* w_vector */)
 {
     if (name == "w000")
         return calculate_w000(surface);
@@ -80,8 +80,8 @@ CompWiseScalarMinkValResultType calculate_w(const std::string& name, const Trian
 
 template <>
 CompWiseVectorMinkValResultType calculate_w(const std::string& name, const Triangulation& surface,
-                                            const CompWiseScalarMinkValResultType& w_scalar,
-                                            const CompWiseVectorMinkValResultType& w_vector)
+                                            const CompWiseScalarMinkValResultType& /* w_scalar */,
+                                            const CompWiseVectorMinkValResultType& /* w_vector */)
 {
     if (name == "w010")
         return calculate_w010(surface);
@@ -116,8 +116,8 @@ CompWiseMatrixMinkValResultType calculate_w(const std::string& name, const Trian
 
 template <>
 CompWiseTensor4MinkValResultType calculate_w(const std::string& name, const Triangulation& surface,
-                                             const CompWiseScalarMinkValResultType& w_scalar,
-                                             const CompWiseVectorMinkValResultType& w_vector)
+                                             const CompWiseScalarMinkValResultType& /* w_scalar */,
+                                             const CompWiseVectorMinkValResultType& /* w_vector */)
 {
     if (name == "w104")
         return calculate_w104(surface);
@@ -126,8 +126,8 @@ CompWiseTensor4MinkValResultType calculate_w(const std::string& name, const Tria
 
 template <>
 CompWiseTensor3MinkValResultType calculate_w(const std::string& name, const Triangulation& surface,
-                                             const CompWiseScalarMinkValResultType& w_scalar,
-                                             const CompWiseVectorMinkValResultType& w_vector)
+                                             const CompWiseScalarMinkValResultType& /* w_scalar */,
+                                             const CompWiseVectorMinkValResultType& /* w_vector */)
 {
     if (name == "w103")
         return calculate_w103(surface);
@@ -136,8 +136,8 @@ CompWiseTensor3MinkValResultType calculate_w(const std::string& name, const Tria
 
 template <>
 CompWiseSphMinkMinkValResultType calculate_w(const std::string& name, const Triangulation& surface,
-                                             const CompWiseScalarMinkValResultType& w_scalar,
-                                             const CompWiseVectorMinkValResultType& w_vector)
+                                             const CompWiseScalarMinkValResultType& /* w_scalar */,
+                                             const CompWiseVectorMinkValResultType& /* w_vector */)
 {
     if (name == "msm")
         return calculate_sphmink(surface);

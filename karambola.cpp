@@ -8,8 +8,8 @@
 //!  -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 
 #include "karambola.h"
-#include "lib/readassimp.h"
 #include <fstream>
+#include "lib/readassimp.h"
 
 int main(int argc, char* argv[])
 {
@@ -28,7 +28,7 @@ int main(int argc, char* argv[])
 
     ReadIntoTriangulation adap1(&surface, CO.labels_set);
     TriangulatingPolyFileSink adap2(&adap1);
-    
+
     if (CO.infilename.rfind(".poly") != std::string::npos)
     {
         std::ifstream is(CO.infilename.c_str());
